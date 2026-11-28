@@ -54,6 +54,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
 ## cryptos
  * [Minera](https://github.com/getminera/minera)
  * [Bitcoin Tracker](https://github.com/jonathanrjpereira/Bitcoin-Bar) - [Video](https://youtu.be/tMMky09HyKA)
+ * [Noderr Micronode](https://micronodes.noderr.xyz/linux) - Node for the Noderr network on Raspberry Pi 3, 4, 5 or Zero 2 W. One command installs it on Raspberry Pi OS bookworm or newer, checks the release signature and starts it at boot. Rewards are testnet NODR during the testnet.
  
 ## clusters
  * **Beowulf**
