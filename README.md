@@ -197,6 +197,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [pibakery](https://github.com/davidferguson/pibakery) - The blocks based, easy to use setup tool for Raspberry Pi
  * [PiProcess Dashboard](https://github.com/initialstate/pi-process-dashboard) -  How to remotely monitor your Raspberry Pi processes
  * [WiringPi](https://github.com/WiringPi/WiringPi)
+ * [Pi Remote](https://github.com/jizzzzz/PiRemote) - Control a Raspberry Pi from Windows with the PC's keyboard, mouse, text clipboard and files over one encrypted link; no VNC or second session.
 
 ## user groups
  * [EXT] [Swiss Raspberry Pi Users Club](http://swissraspberry.ch/)
