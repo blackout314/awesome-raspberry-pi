@@ -129,7 +129,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
  * [PiZero TFT Adapter](https://github.com/solon/pi-zero-tft-adapter) Pi Zero 2" TFT Adapter
  * [Pi GPIO Example](https://github.com/lasandell/RaspberryPi) and [Blog article](https://luketopia.net/2013/07/28/raspberry-pi-gpio-via-the-shell/) [archive.is copy](http://archive.is/IUBAm)
  * [EXT] [Raspberry PI handheld](https://www.xda-developers.com/raspberry-pi-console-altoids-tin/)
- * [SWD Flasher](https://github.com/jizzzzz/swd-flasher) - Flash nRF54L15 and other SWD microcontrollers from the Pi's GPIO pins with OpenOCD, no J-Link needed; desktop app and CLI.
+ * [SWD Flasher](https://github.com/jizzzzz/swd-flasher) - Flash an nRF54L15 over SWD straight from the Pi's GPIO pins with OpenOCD, no J-Link needed; desktop app and CLI.
 
 ## energy
  * [EXT] [Raspberry Pi Solar Tracker](http://www.polyideas.com/blog/2015/8/18/raspberry-pi-solar-tracker)
