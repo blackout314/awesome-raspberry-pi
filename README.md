@@ -28,6 +28,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
 - [wearable](#wearable)
 
 ## 3d print
+* [OctoPrint](https://octoprint.org/) - Web interface for controlling and monitoring 3D printers, commonly run on a Raspberry Pi
  * [EXT] [print server](http://www.woodsy.co/2015/07/octoprint-raspberry-pi-3d-printer-server/)
 
 ## android
