@@ -190,6 +190,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [casaOS](https://github.com/IceWhaleTech/CasaOS)
  * [umbrel](https://github.com/getumbrel/umbrel)
  * [yunohost](https://github.com/YunoHost/yunohost)
+ * [EXT] [WireGuard VPN on a Raspberry Pi 5](https://www.vpnsmith.com/en/blog/self-host-vpn-raspberry-pi-5-guide-2026) - Step-by-step self-hosted WireGuard server: OS setup, port forwarding, DuckDNS, and phone/desktop clients.
 ### dev
  * [homelab](https://github.com/khuedoan/homelab)
  * [onedev](https://github.com/theonedev/onedev)
