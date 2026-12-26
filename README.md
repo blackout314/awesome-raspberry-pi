@@ -149,6 +149,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
 ## home stuff
  * [EXT] [ScrapPi - Upcycled Media Hub](http://www.instructables.com/id/ScrapPi-Upcycled-Media-Hub/?ALLSTEPS)
  * [Lumos - Smart Lamp for Better Sleep](https://github.com/jonathanrjpereira/Lumos)
+ * [DropLight](https://github.com/Guciolek/DropLight) - Music light show for WLED LED strips that analyses the whole song ahead, so the lights hit the drop on time. Runs on a Pi 4/5 as a systemd service or Docker container, with a web panel.
 
 ## monitoring
  * [raspcontrol](https://gitlab.com/blackout314/rctrl)
