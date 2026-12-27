@@ -169,6 +169,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [EXT] [low cost raspberry pi robot with computer vision](https://jblkacademic.wordpress.com/2015/08/26/low-cost-raspberry-pi-robot-with-computer-vision/)
  * [piArm](https://github.com/RorschachUK/meArmPi) - [site](https://hackaday.io/project/181-mearm-your-robot)
  * [RasRobot 4WD TB6612FNG checklist](https://github.com/willoc2023/rasrobot-tb6612fng-4wd) - Practical Raspberry Pi motor-driver checklist with wiring, common-ground, standby-pin and staged motor tests.
+ * [itwalks robot dog](https://github.com/abdumutalipabay0/itwalks/tree/main/dog) - 3D-printable robot dog with twelve hobby servos. An ESP32 does the walking (found in simulation), a Raspberry Pi can steer it with short JSON messages over USB or WiFi - [site](https://abdumutalipabay0.github.io/itwalks/)
 
 ## security
  * [EXT] [CircClean](https://www.circl.lu/projects/CIRCLean/) clean your usbkey
