@@ -202,6 +202,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [WiringPi](https://github.com/WiringPi/WiringPi)
  * [Pi Remote](https://github.com/jizzzzz/PiRemote) - Control a Raspberry Pi from Windows with the PC's keyboard, mouse, text clipboard and files over one encrypted link; no VNC or second session.
  * [USBAnywhere](https://github.com/oscarlosu-lab/USBAnywhere) - Free, open-source (GPLv3) USB-over-IP ecosystem to share USB devices attached to a Raspberry Pi over LAN/VPN with Windows, Linux, macOS, and Android clients.
+ * [EXT] [Recover a Raspberry Pi SD card that no longer boots](https://www.save-my-disk.com/en/blog/recover-photos-from-corrupted-sd-card#raspberry-pi-card-that-no-longer-boots) - Get /home back from the ext4 rootfs when Windows only shows bootfs: ddrescue image with a map file, losetup -P, read-only mount without journal replay (ro,noload), PhotoRec on the image as a fallback
 
 ## user groups
  * [EXT] [Swiss Raspberry Pi Users Club](http://swissraspberry.ch/)
