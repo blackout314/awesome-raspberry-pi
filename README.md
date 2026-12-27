@@ -9,14 +9,14 @@ Curated list of projects with raspberry pi on whole www (!only github)
 - [android](#android)
 - [automation](#automation)
 - [cryptos](#cryptos)
-- [cluster](#cluster)
+- [clusters](#clusters)
 - [computer stuffs](#computer-stuffs)
 - [domotic](#domotic)
 - [electronic](#electronic)
 - [energy](#energy)
 - [examples](#examples)
 - [gadget](#gadget)
-- [home stuffs](#home-stuffs)
+- [home stuff](#home-stuff)
 - [monitoring](#monitoring)
 - [resources](#resources)
 - [replacement](#replacement)
@@ -149,9 +149,11 @@ Curated list of projects with raspberry pi on whole www (!only github)
 ## home stuff
  * [EXT] [ScrapPi - Upcycled Media Hub](http://www.instructables.com/id/ScrapPi-Upcycled-Media-Hub/?ALLSTEPS)
  * [Lumos - Smart Lamp for Better Sleep](https://github.com/jonathanrjpereira/Lumos)
+ * [DropLight](https://github.com/Guciolek/DropLight) - Music light show for WLED LED strips that analyses the whole song ahead, so the lights hit the drop on time. Runs on a Pi 4/5 as a systemd service or Docker container, with a web panel.
 
 ## monitoring
  * [raspcontrol](https://gitlab.com/blackout314/rctrl)
+ * [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Continuous latency and packet loss monitoring for a home internet connection, built on SmokePing: ping, DNS, TCP, and HTTP probes, Grafana dashboards, and alerts. Runs on a 64-bit Pi with Docker.
  * [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring (HTTP, DNS, TCP, ping, TLS, databases, heartbeats) with status pages. Runs on a Pi as a linux/arm64 Docker image or binary, SQLite by default.
  * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring (Modbus TCP, OPC UA, S7, BACnet/IP) with dashboards, alarms and an SQLite historian. Runs on a Pi as a prebuilt linux/aarch64 binary.
 
@@ -167,6 +169,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [EXT] [low cost raspberry pi robot with computer vision](https://jblkacademic.wordpress.com/2015/08/26/low-cost-raspberry-pi-robot-with-computer-vision/)
  * [piArm](https://github.com/RorschachUK/meArmPi) - [site](https://hackaday.io/project/181-mearm-your-robot)
  * [RasRobot 4WD TB6612FNG checklist](https://github.com/willoc2023/rasrobot-tb6612fng-4wd) - Practical Raspberry Pi motor-driver checklist with wiring, common-ground, standby-pin and staged motor tests.
+ * [itwalks robot dog](https://github.com/abdumutalipabay0/itwalks/tree/main/dog) - 3D-printable robot dog with twelve hobby servos. An ESP32 does the walking (found in simulation), a Raspberry Pi can steer it with short JSON messages over USB or WiFi - [site](https://abdumutalipabay0.github.io/itwalks/)
 
 ## security
  * [EXT] [CircClean](https://www.circl.lu/projects/CIRCLean/) clean your usbkey
@@ -190,6 +193,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [casaOS](https://github.com/IceWhaleTech/CasaOS)
  * [umbrel](https://github.com/getumbrel/umbrel)
  * [yunohost](https://github.com/YunoHost/yunohost)
+ * [EXT] [WireGuard VPN on a Raspberry Pi 5](https://www.vpnsmith.com/en/blog/self-host-vpn-raspberry-pi-5-guide-2026) - Step-by-step self-hosted WireGuard server: OS setup, port forwarding, DuckDNS, and phone/desktop clients.
 ### dev
  * [homelab](https://github.com/khuedoan/homelab)
  * [onedev](https://github.com/theonedev/onedev)
@@ -203,6 +207,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [Pi Remote](https://github.com/jizzzzz/PiRemote) - Control a Raspberry Pi from Windows with the PC's keyboard, mouse, text clipboard and files over one encrypted link; no VNC or second session.
  * [USBAnywhere](https://github.com/oscarlosu-lab/USBAnywhere) - Free, open-source (GPLv3) USB-over-IP ecosystem to share USB devices attached to a Raspberry Pi over LAN/VPN with Windows, Linux, macOS, and Android clients.
  * [EXT] [Recover a Raspberry Pi SD card that no longer boots](https://www.save-my-disk.com/en/blog/recover-photos-from-corrupted-sd-card#raspberry-pi-card-that-no-longer-boots) - Get /home back from the ext4 rootfs when Windows only shows bootfs: ddrescue image with a map file, losetup -P, read-only mount without journal replay (ro,noload), PhotoRec on the image as a fallback
+ * [Caspian-BYOC](https://github.com/Iman/caspian) - Turns a Raspberry Pi into a Wi-Fi hotspot that sends every connected device through your own proxy config.
 
 ## user groups
  * [EXT] [Swiss Raspberry Pi Users Club](http://swissraspberry.ch/)
