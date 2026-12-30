@@ -186,7 +186,7 @@ where to discover new articles, tools, libraries etc related to raspberry pi
  * [Raspberry Pi Security System](https://github.com/FutureSharks/rpi-security)
  * [SecPi](https://github.com/SecPi/SecPi) Home Alarm System
  * [PiHole](https://github.com/pi-hole/pi-hole) Block AD server [Web Admin Panel](https://github.com/pi-hole/AdminLTE)
- * [NRD Lookup Table](https://github.com/domainkits/nrd-lookup-table) - Check newly registered domains offline on a Pi (128 MB RAM, updated hourly, includes Pi-hole v6 companion) - [downloads](https://domainkits.com/download/nrd-filter)
+ * [NRD Lookup Table](https://github.com/domainkits/nrd-lookup-table) - Check newly registered domains offline on a Pi (128 MB RAM, updated hourly, includes Pi-hole v6 companion) - [downloads](https://domainkits.com/download/nrd-lookup-table)
  * [pwn express](https://github.com/pwnieexpress/raspberry_pwn) pentesting stuffs
  * [SkimScanner](https://github.com/photoresistor/raspi_skimscan/blob/master/raspi_skimscan.py) skim scanner
 
