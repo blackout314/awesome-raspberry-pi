@@ -156,6 +156,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
  * [Smoking Pi](https://github.com/estcarisimo/smoking-pi) - Continuous latency and packet loss monitoring for a home internet connection, built on SmokePing: ping, DNS, TCP, and HTTP probes, Grafana dashboards, and alerts. Runs on a 64-bit Pi with Docker.
  * [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitoring (HTTP, DNS, TCP, ping, TLS, databases, heartbeats) with status pages. Runs on a Pi as a linux/arm64 Docker image or binary, SQLite by default.
  * [Voltrus SCADA](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA and industrial monitoring (Modbus TCP, OPC UA, S7, BACnet/IP) with dashboards, alarms and an SQLite historian. Runs on a Pi as a prebuilt linux/aarch64 binary.
+ * [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing. Runs directly on a Pi with Node.js or Docker, localhost-bound and read-only by default.
 
 ## resources
 where to discover new articles, tools, libraries etc related to raspberry pi
