@@ -131,6 +131,7 @@ Curated list of projects with raspberry pi on whole www (!only github)
  * [Pi GPIO Example](https://github.com/lasandell/RaspberryPi) and [Blog article](https://luketopia.net/2013/07/28/raspberry-pi-gpio-via-the-shell/) [archive.is copy](http://archive.is/IUBAm)
  * [EXT] [Raspberry PI handheld](https://www.xda-developers.com/raspberry-pi-console-altoids-tin/)
  * [SWD Flasher](https://github.com/jizzzzz/swd-flasher) - Flash an nRF54L15 over SWD straight from the Pi's GPIO pins with OpenOCD, no J-Link needed; desktop app and CLI.
+ * [IoT Visualized](https://github.com/JSA-Masterchief/iot-visualized) - Free interactive 3D pinouts for the Raspberry Pi, the Pico and 2,500+ parts, with a circuit builder that checks every wire and MicroPython on the Pico running in the browser - [site](https://jsa-masterchief.github.io/iot-visualized/)
 
 ## energy
  * [EXT] [Raspberry Pi Solar Tracker](http://www.polyideas.com/blog/2015/8/18/raspberry-pi-solar-tracker)
